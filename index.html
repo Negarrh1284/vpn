@@ -10,21 +10,22 @@
 <body class="font-(family-name:--my-font)">
     <footer>
         <!-- navbar -->
-            <div class="flex flex-col gap-3 md:flex-row justify-around py-3 items-center">
+            <div class="flex flex-row gap-3 justify-between  md:justify-around py-3 px-5 items-center">
                 <!-- name and logo-->
                 <div class="flex flex-row items-center"> <img src="assets/icons/logo.svg" alt="">لاسلیز <span class="font-extrabold"> وی پی ان</span></div>
                 <!-- options -->
-                <div class="flex flex-row gap-5">
+                <div class="hidden md:flex flex-row gap-5">
                     <div>ویژگی ها</div>
                     <div>قیمت گذاری</div>
                     <div>گواهینامه</div>
                     <div>پشتیبانی</div>
                 </div>
                 <!-- sign in & out -->
-                <div class="flex flex-row gap-3">
+                <div class="hidden md:flex flex-row gap-3">
                     <button class="border border-red-600 text-red-600 py-1 px-2 rounded-2xl">ثبت نام</button>
                     <button class=" py-1 px-2 rounded-2xl">ورود</button>
                 </div>
+                <div class="flex md:hidden"><img src="assets/icons/menu.svg" alt=""></div>
             </div>
     </footer>
 </body>
