@@ -7,9 +7,7 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-red-600: oklch(57.7% 0.245 27.325);
     --color-amber-200: oklch(92.4% 0.12 95.746);
-    --color-amber-300: oklch(87.9% 0.169 91.605);
     --color-amber-800: oklch(47.3% 0.137 46.201);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -173,9 +171,6 @@
   }
 }
 @layer utilities {
-  .z-2 {
-    z-index: 2;
-  }
   .order-1 {
     order: 1;
   }
@@ -184,12 +179,6 @@
   }
   .mx-auto {
     margin-inline: auto;
-  }
-  .mr-10 {
-    margin-right: calc(var(--spacing) * 10);
-  }
-  .mr-20 {
-    margin-right: calc(var(--spacing) * 20);
   }
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
@@ -203,110 +192,14 @@
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
-  .w-4 {
-    width: calc(var(--spacing) * 4);
-  }
   .w-4\/5 {
     width: calc(4/5 * 100%);
-  }
-  .w-5 {
-    width: calc(var(--spacing) * 5);
   }
   .w-5\/6 {
     width: calc(5/6 * 100%);
   }
   .w-full {
     width: 100%;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
-  }
-  .list-inside {
-    list-style-position: inside;
-  }
-  .list-disc {
-    list-style-type: disc;
-  }
-  .list-image-\[url\(\)\] {
-    list-style-image: url();
-  }
-  .list-image-\[url\(\.\)\] {
-    list-style-image: url(.);
-  }
-  .list-image-\[url\(\.\.\/assets\/icons\/tick-circle\.png\)\] {
-    list-style-image: url(../assets/icons/tick-circle.png);
-  }
-  .list-image-\[url\(\.\.\/assets\/icons\/tickcircle\.png\)\] {
-    list-style-image: url(../assets/icons/tickcircle.png);
-  }
-  .list-image-\[url\(\.\.\/assets\/icons\/tickcircle\.svg\)\] {
-    list-style-image: url(../assets/icons/tickcircle.svg);
-  }
-  .list-image-\[url\(\.\.\/assets\/images\/tick-circle\.png\)\] {
-    list-style-image: url(../assets/images/tick-circle.png);
-  }
-  .list-image-\[url\(\.\/as\)\] {
-    list-style-image: url(./as);
-  }
-  .list-image-\[url\(\.\/assets\/\)\] {
-    list-style-image: url(./assets/);
-  }
-  .list-image-\[url\(\.\/assets\/icons\/\)\] {
-    list-style-image: url(./assets/icons/);
-  }
-  .list-image-\[url\(\.\/assets\/icons\/tickcircle\.svg\)\] {
-    list-style-image: url(./assets/icons/tickcircle.svg);
-  }
-  .list-image-\[url\(\.\/assets\/ima\)\] {
-    list-style-image: url(./assets/ima);
-  }
-  .list-image-\[url\(\.\/assets\/images\)\] {
-    list-style-image: url(./assets/images);
-  }
-  .list-image-\[url\(\.\/assets\/images\/\)\] {
-    list-style-image: url(./assets/images/);
-  }
-  .list-image-\[url\(\.\/assets\/images\/tic\)\] {
-    list-style-image: url(./assets/images/tic);
-  }
-  .list-image-\[url\(\.\/assets\/images\/tick-circle\)\] {
-    list-style-image: url(./assets/images/tick-circle);
-  }
-  .list-image-\[url\(\.\/assets\/images\/tick-circle\.png\)\] {
-    list-style-image: url(./assets/images/tick-circle.png);
-  }
-  .list-image-\[url\(as\)\] {
-    list-style-image: url(as);
-  }
-  .list-image-\[url\(assets\)\] {
-    list-style-image: url(assets);
-  }
-  .list-image-\[url\(assets\/\)\] {
-    list-style-image: url(assets/);
-  }
-  .list-image-\[url\(assets\/images\)\] {
-    list-style-image: url(assets/images);
-  }
-  .list-image-\[url\(assets\/images\/\)\] {
-    list-style-image: url(assets/images/);
-  }
-  .list-image-\[url\(assets\/images\/tic\)\] {
-    list-style-image: url(assets/images/tic);
-  }
-  .list-image-\[url\(assets\/images\/tick-circle\.png\)\] {
-    list-style-image: url(assets/images/tick-circle.png);
-  }
-  .list-image-\[url\(assets\/ims\)\] {
-    list-style-image: url(assets/ims);
-  }
-  .list-image-\[url\] {
-    list-style-image: url;
   }
   .flex-col {
     flex-direction: column;
@@ -329,9 +222,6 @@
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
-  .gap-4 {
-    gap: calc(var(--spacing) * 4);
-  }
   .gap-5 {
     gap: calc(var(--spacing) * 5);
   }
@@ -341,9 +231,6 @@
   .gap-20 {
     gap: calc(var(--spacing) * 20);
   }
-  .self-center {
-    align-self: center;
-  }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
@@ -351,25 +238,11 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
-  .border-l {
-    border-left-style: var(--tw-border-style);
-    border-left-width: 1px;
-  }
-  .border-l-2 {
-    border-left-style: var(--tw-border-style);
-    border-left-width: 2px;
-  }
   .border-\(--red\) {
     border-color: var(--red);
   }
   .bg-\(--red\) {
     background-color: var(--red);
-  }
-  .bg-amber-200 {
-    background-color: var(--color-amber-200);
-  }
-  .bg-amber-800 {
-    background-color: var(--color-amber-800);
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
@@ -419,18 +292,11 @@
   .text-white {
     color: var(--color-white);
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-\[\#AEAEAE\] {
     --tw-shadow-color: #AEAEAE;
     @supports (color: color-mix(in lab, red, red)) {
       --tw-shadow-color: color-mix(in oklab, #AEAEAE var(--tw-shadow-alpha), transparent);
     }
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .md\:order-1 {
     @media (width >= 48rem) {
@@ -564,11 +430,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -588,7 +449,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
     }
   }
 }
