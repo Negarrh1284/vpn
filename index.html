@@ -47,23 +47,25 @@
                 </div>
                 <div class="mb-10"></div>
                 <!-- آمار و ارقام -->
-                <div class="flex md:shadow-2xl shadow-[#AEAEAE] rounded-2xl justify-between items-center mx-auto gap-10 py-5 px-2 md:px-20 w-5/6 md:w-1/2">
+                <div class="flex gap-5 md:shadow-2xl shadow-[#AEAEAE] rounded-2xl justify-around items-center mx-auto py-5 px-2 md:px-10 w-5/6 md:w-1/2">
                     <div class=" flex justify-center items-center gap-2">
                         <img src="assets/icons/user.svg" alt="">
                         <div class="flex flex-col">
                             <p class="font-bold">+90</p>
                             <p class="text-(--gray)">کاربر</p>
                         </div>
-                        <img src="assets/icons/line.svg" alt="">
+                        
                     </div>
+                    <img src="assets/icons/line.svg" alt="" >
                     <div class=" flex justify-center items-center gap-2">
                         <img src="assets/icons/location.svg" alt="">
                         <div class="flex flex-col">
                             <p class="font-bold">+50</p>
                             <p class="text-(--gray)">مکان</p>
                         </div>
-                        <img src="assets/icons/line.svg" alt="">
+                        
                     </div>
+                    <img src="assets/icons/line.svg" alt="">
                     <div class=" flex justify-center items-center gap-2">
                         <img src="assets/icons/server.svg" alt="">
                         <div class="flex flex-col">
@@ -289,13 +291,28 @@
                             </div>
                         </div>
                 </div>
+                <br>
+                <!-- slider control-->
+                 <div class="flex justify-between w-5/6 items-center mx-auto">
+                    <!-- نقطه ها -->
+                    <div>
+                        <button class="bg-(--red) w-14 h-3 rounded-2xl"></button>
+                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                    </div>
+                    <!-- دکمه چپ و راست -->
+                    <div class="flex gap-10">
+                        <button class="bg-[#D8D8D8] w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl rotate-y-180"> > </button>
+                        <button class="bg-(--red) w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl"> > </button>
+                    </div>
+                 </div>
             </section>
         <div class="mb-20"></div>
-        
     </main>
     <footer>
         <!-- subscribe -->
-            <section class=" relative z-10 -mb-5 bg-white flex flex-col gap-10 px-10 py-15 rounded-3xl lg:flex-row text-center lg:text-right justify-between w-11/12 sm:w-4/5 items-center mx-auto shadow-2xl">
+            <section class=" relative z-10 mb-10 lg:-mb-5 bg-white flex flex-col gap-10 px-10 py-15 rounded-3xl lg:flex-row text-center lg:text-right justify-between w-11/12 sm:w-4/5 items-center mx-auto shadow-2xl">
                 <!-- متن -->
                     <div>
                         <h2 class="text-lg md:text-2xl font-bold">همین حالا مشترک شوید تا از امکانات ویژه بهره‌مند شوید!</h2>
@@ -304,11 +321,25 @@
                 <!-- دکمه -->
                     <button class="bg-(--red) text-white px-7 py-3 rounded-2xl"> مشترک شوید</button>
             </section>
-        <!-- footer -->
+        <!-- connect us -->
             <section class="bg-(--light-gray)">
                 <section class="flex flex-col gap-10 md:flex-row py-10 w-11/12 md:w-4/5 justify-center items-center mx-auto text-center md:text-right">
+                    <div class="w-full md:w-1/3 text-sm md:text-base order-2 md:order-1">
+                        <!-- لوگو -->
+                            <div class="flex flex-row gap-1 items-center justify-center md:justify-start"> <img src="assets/icons/logo.svg" alt="">لاسلیز <span class="font-extrabold"> وی پی ان</span></div>
+                        <!-- متن -->
+                            <div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است</p>
+                            </div>
+                        <!-- راه های ارتباطی -->
+                            <div class="flex gap-5 items-center justify-center md:justify-start">
+                                <img src="assets/icons/facebook.svg" alt="">
+                                <img src="assets/icons/whatsapp.svg" alt="">
+                                <img src="assets/icons/youtube.svg" alt="">
+                            </div>
+                    </div>
                     <!-- گزینه ها -->
-                    <div class="flex gap-1.5 md:gap-10 w-full md:w-1/2 justify-center text-sm md:text-base ">
+                    <div class="flex gap-1.5 md:gap-10 w-full md:w-1/2 justify-center text-sm md:text-base order-1 md:order-2">
                         <ul>
                             <li class="font-bold">محصولات</li>
                             <li class="text-(--gray)">دانلود</li>
@@ -334,23 +365,9 @@
                             <li class="text-(--gray)">وابسته</li>
                         </ul>
                     </div>
-                    <div class="w-full md:w-1/3 text-sm md:text-base">
-                        <!-- لوگو -->
-                            <div class="flex flex-row gap-1 items-center justify-center md:justify-start"> <img src="assets/icons/logo.svg" alt="">لاسلیز <span class="font-extrabold"> وی پی ان</span></div>
-                        <!-- متن -->
-                            <div>
-                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است</p>
-                            </div>
-                        <!-- راه های ارتباطی -->
-                            <div class="flex gap-5 items-center justify-center md:justify-start">
-                                <img src="assets/icons/facebook.svg" alt="">
-                                <img src="assets/icons/whatsapp.svg" alt="">
-                                <img src="assets/icons/youtube.svg" alt="">
-                            </div>
-                    </div>
+
                 </section>
             </section>
-            <div class="mb-40"></div>
     </footer>
 </body>
 </html>
