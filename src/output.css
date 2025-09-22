@@ -334,11 +334,20 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-\(--BORDER\) {
+    border-color: var(--BORDER);
+  }
+  .border-\(--border-gray\) {
+    border-color: var(--border-gray);
+  }
   .border-\(--gray\) {
     border-color: var(--gray);
   }
   .border-\(--red\) {
     border-color: var(--red);
+  }
+  .border-\[\#D4D4D4\] {
+    border-color: #D4D4D4;
   }
   .border-gray-300 {
     border-color: var(--color-gray-300);
@@ -460,6 +469,13 @@
       }
     }
   }
+  .hover\:bg-\(--gray\) {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--gray);
+      }
+    }
+  }
   .hover\:bg-\(--red\) {
     &:hover {
       @media (hover: hover) {
@@ -478,6 +494,13 @@
     &:hover {
       @media (hover: hover) {
         color: var(--gray);
+      }
+    }
+  }
+  .hover\:text-\(--light-gray\) {
+    &:hover {
+      @media (hover: hover) {
+        color: var(--light-gray);
       }
     }
   }

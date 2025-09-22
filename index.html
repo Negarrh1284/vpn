@@ -16,10 +16,10 @@
 
                 <!-- آپشن ها -->
                 <ul class="hidden md:flex flex-row gap-5">
-                    <li>ویژگی ها</li>
-                    <li>قیمت گذاری</li>
-                    <li>گواهینامه</li>
-                    <li>پشتیبانی</li>
+                    <li class="hover:text-(--gray) transition">ویژگی ها</li>
+                    <li class="hover:text-(--gray) transition">قیمت گذاری</li>
+                    <li class="hover:text-(--gray) transition">گواهینامه</li>
+                    <li class="hover:text-(--gray) transition">پشتیبانی</li>
                 </ul>
                 <!-- صفحه ثبت نام -->
                 <div class="hidden md:flex flex-row gap-3">
@@ -31,11 +31,11 @@
             <div class="mb-20"></div>
     </header>
     <main>
-        <!-- معرفی-->
+        <!-- introduce-->
             <section>
                 <!-- مقدمه -->
                 <div class="flex flex-col md:flex-row w-4/5 mx-auto gap-20 justify-center items-center text-center md:text-right">
-                    <div class="w-full md:w-1/2 flex justify-center items-center"><img src="assets/images/picture 1.png" alt=""></div>
+                    <div class="w-full md:w-1/2 flex justify-center items-center"><img src="assets/images/picture-1.png" alt=""></div>
                     <div class="w-full md:w-1/2">
                         <h1 class="  text-2xl lg:text-3xl">آیا می خواهید همه چیز با <span class="font-extrabold">لاسلیز وی پی ان</span> راحت باشد؟</h1>
                         <br>
@@ -63,7 +63,6 @@
                             <p class="font-bold">+50</p>
                             <p class="text-(--gray)">مکان</p>
                         </div>
-                        
                     </div>
                     <img src="assets/icons/line.svg" alt="">
                     <div class=" flex justify-center items-center gap-2">
@@ -76,7 +75,7 @@
                 </div>
             </section>
         <div class="mb-20"></div>
-        <!-- ویژگی ها -->
+        <!-- points-->
             <section class="flex flex-col md:flex-row w-4/5 mx-auto gap-20 justify-center items-center">
                 <div class="w-full md:w-1/2 order-2 md:order-1">
                     <p class="font-bold text-2xl lg:text-3xl">ما ویژگی‌های زیادی را ارائه می‌دهیم که می‌توانید از آنها استفاده کنید</p>
@@ -90,7 +89,7 @@
                             <li class="flex gap-2 items-center"><img src="assets/icons/tickcircle.svg" alt="">بدون محدودیت زمانی خاص</li>
                         </ul>
                 </div>
-                <div class="w-full md:w-1/2 order-1 md:order-2  flex justify-center items-center"><img src="assets/images/picture 2.png" alt=""></div>
+                <div class="w-full md:w-1/2 order-1 md:order-2  flex justify-center items-center"><img src="assets/images/picture-2.png" alt=""></div>
             </section>
         <div class="mb-20"></div>
         <!-- plans -->
@@ -105,7 +104,7 @@
                 <!-- طرح ها -->
                 <div class="grid gap-4 w-4/5 sm:w-2/5 lg:w-2/3 grid-cols-1 lg:grid-cols-3 mx-auto">
                     <!-- طرح رایگان -->
-                    <div class="border border-(--gray) text-center px-10 py-5 rounded-2xl flex flex-col justify-between items-center ">
+                    <div class="border border-(--border-gray) text-center px-10 py-5 rounded-2xl flex flex-col justify-between items-center ">
                         <div>
                             <img src="assets/images/Premium.png" alt="">
                             <br>
@@ -130,7 +129,7 @@
                         </div>
                     </div>
                     <!-- طرح استاندارد -->
-                    <div class="border border-(--gray) text-center px-5 py-5 flex flex-col justify-between items-center rounded-2xl">
+                    <div class="border border-(--border-gray) text-center px-5 py-5 flex flex-col justify-between items-center rounded-2xl">
                         <div>
                             <img src="assets/images/Premium.png" alt="">
                             <br>
@@ -161,7 +160,7 @@
                         </div>
                     </div>
                     <!-- پریمیوم -->
-                    <div class="border border-(--gray) text-center px-5 py-5 rounded-2xl flex flex-col justify-between items-center">
+                    <div class="border border-(--border-gray) text-center px-5 py-5 rounded-2xl flex flex-col justify-between items-center">
                         <div>
                             <img src="assets/images/Premium.png" alt="">
                             <br>
@@ -204,7 +203,6 @@
                     </div>
                     <br><br>
                 <!-- نقشه جهانی -->
-                
                     <div class="w-11/12 md:w-3/5 mx-auto flex justify-center items-center">
                         <img src="assets/images/global.png" alt="">
                     </div>
@@ -223,90 +221,90 @@
                     </div>
                     <br><br>
                 <!-- نظرات -->
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mx-auto w-4/5 sm:w-3/5 lg:w-11/12">
-                    <!-- comment1 -->
-                        <div class="border border-gray-300 px-6 py-3 rounded-2xl">
-                            <!-- مشخصات فرد -->
-                            <div class="flex gap-5 justify-around items-center">
-                                <div>
-                                    <img src="assets/images/customer-1.png" alt="">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mx-auto w-4/5 sm:w-3/5 lg:w-11/12">
+                        <!-- comment1 -->
+                            <div class="border border-(--border-gray) px-6 py-3 rounded-2xl">
+                                <!-- مشخصات فرد -->
+                                <div class="flex gap-5 justify-around items-center">
+                                    <div>
+                                        <img src="assets/images/customer-1.png" alt="">
+                                    </div>
+                                    <div class="text-sm sm:text-base">
+                                        <h3 class="text-lg font-bold">بروکلین سیمون</h3>
+                                        <h4 class="text-(--gray)">ورشو، لهستان</h4>
+                                    </div>
+                                    <div>
+                                        <br>
+                                        <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
+                                    </div>
                                 </div>
-                                <div class="text-sm sm:text-base">
-                                    <h3 class="text-lg font-bold">بروکلین سیمون</h3>
-                                    <h4 class="text-(--gray)">ورشو، لهستان</h4>
-                                </div>
-                                <div>
-                                    <br>
-                                    <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
-                                </div>
-                            </div>
-                            <br>
-                            <!-- کامنت -->
-                            <div class="text-(--gray)">
-                                <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
-                            </div>
-                        </div>
-                    <!-- comment2 -->
-                        <div class="border border-gray-300 px-6 py-3 rounded-2xl">
-                            <!-- مشخصات فرد -->
-                            <div class="flex gap-5 justify-around items-center">
-                                <div>
-                                    <img src="assets/images/customer-2.png" alt="">
-                                </div>
-                                <div class="text-sm sm:text-base">
-                                    <h3 class="text-lg font-bold">دارلین رابرتسون</h3>
-                                    <h4 class="text-(--gray)">ورشو، لهستان</h4>
-                                </div>
-                                <div>
-                                    <br>
-                                    <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
+                                <br>
+                                <!-- کامنت -->
+                                <div class="text-(--gray)">
+                                    <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
                                 </div>
                             </div>
-                            <br>
-                            <!-- کامنت -->
-                            <div class="text-(--gray)">
-                                <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
-                            </div>
-                        </div>
-                    <!-- comment3 -->
-                        <div class="border border-gray-300 px-6 py-3 rounded-2xl">
-                            <!-- مشخصات فرد -->
-                            <div class="flex gap-5 justify-around items-center">
-                                <div>
-                                    <img src="assets/images/customer-3.png" alt="">
+                        <!-- comment2 -->
+                            <div class="border border-(--border-gray) px-6 py-3 rounded-2xl">
+                                <!-- مشخصات فرد -->
+                                <div class="flex gap-5 justify-around items-center">
+                                    <div>
+                                        <img src="assets/images/customer-2.png" alt="">
+                                    </div>
+                                    <div class="text-sm sm:text-base">
+                                        <h3 class="text-lg font-bold">دارلین رابرتسون</h3>
+                                        <h4 class="text-(--gray)">ورشو، لهستان</h4>
+                                    </div>
+                                    <div>
+                                        <br>
+                                        <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
+                                    </div>
                                 </div>
-                                <div class="text-sm sm:text-base">
-                                    <h3 class="text-lg font-bold">دارل استوراد</h3>
-                                    <h4 class="text-(--gray)">ورشو، لهستان</h4>
-                                </div>
-                                <div>
-                                    <br>
-                                    <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
+                                <br>
+                                <!-- کامنت -->
+                                <div class="text-(--gray)">
+                                    <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
                                 </div>
                             </div>
-                            <br>
-                            <!-- کامنت -->
-                            <div class="text-(--gray)">
-                                <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
+                        <!-- comment3 -->
+                            <div class="border border-(--border-gray) px-6 py-3 rounded-2xl">
+                                <!-- مشخصات فرد -->
+                                <div class="flex gap-5 justify-around items-center">
+                                    <div>
+                                        <img src="assets/images/customer-3.png" alt="">
+                                    </div>
+                                    <div class="text-sm sm:text-base">
+                                        <h3 class="text-lg font-bold">دارل استوراد</h3>
+                                        <h4 class="text-(--gray)">ورشو، لهستان</h4>
+                                    </div>
+                                    <div>
+                                        <br>
+                                        <p class="flex justify-between items-center text-(--gray) gap-1"> <img src="assets/icons/star.svg" alt="">4.5</p>
+                                    </div>
+                                </div>
+                                <br>
+                                <!-- کامنت -->
+                                <div class="text-(--gray)">
+                                    <p>«وای... من خیلی خوشحالم که از این وی‌پی‌ان استفاده می‌کنم، معلوم شد که بیشتر از انتظاراتم بوده و تا الان هیچ مشکلی وجود نداشته. لاسلیز وی پی ان همیشه بهترینه.»</p>
+                                </div>
                             </div>
-                        </div>
-                </div>
+                    </div>
                 <br>
                 <!-- slider control-->
-                 <div class="flex justify-between w-5/6 items-center mx-auto">
-                    <!-- نقطه ها -->
-                    <div>
-                        <button class="bg-(--red) w-14 h-3 rounded-2xl"></button>
-                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
-                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
-                        <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                    <div class="flex justify-between w-5/6 items-center mx-auto">
+                        <!-- نقطه ها -->
+                        <div>
+                            <button class="bg-(--red) w-14 h-3 rounded-2xl"></button>
+                            <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                            <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                            <button class="bg-[#D8D8D8] w-2.5 h-2.5 rounded-4xl"></button>
+                        </div>
+                        <!-- دکمه چپ و راست -->
+                        <div class="flex gap-10">
+                            <button class="bg-[#D8D8D8] w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl rotate-y-180"> > </button>
+                            <button class="bg-(--red) w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl"> > </button>
+                        </div>
                     </div>
-                    <!-- دکمه چپ و راست -->
-                    <div class="flex gap-10">
-                        <button class="bg-[#D8D8D8] w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl rotate-y-180"> > </button>
-                        <button class="bg-(--red) w-5 h-5 p-5 rounded-full flex  justify-center items-center text-white text-2xl"> > </button>
-                    </div>
-                 </div>
             </section>
         <div class="mb-20"></div>
     </main>
